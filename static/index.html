@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servicio personalizado de joyas</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="chat">
+      <header>💍 Solicitud de joya personalizada</header>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="chat-form" autocomplete="off">
+        <textarea id="input" rows="2" required placeholder=""></textarea>
+        <!--<textarea id="input" rows="2" required
+          placeholder="Ej: El cliente CLI-025, cel 987654321, quiere dos anillos de plata 950, modelo solitario clásico, talla 14, grabado A&M, para el 20/12/2026"></textarea>-->
+        <button type="submit" id="send">Enviar</button>
+      </form>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
