@@ -293,7 +293,7 @@ def chat(body: ChatIn):
 
     SESSIONS.pop(body.session_id, None)  # reinicia para una nueva solicitud
     return {
-        "reply": "¡Listo! Su ficha de servicio fue generada:",
+        "reply": "¡Listo! Su ficha de servicio fue generada con éxito, descargue o comparta el link de la ficha de servicio a su cliente:",
         "complete": True,
         "link": link,
         "payload": payload,
